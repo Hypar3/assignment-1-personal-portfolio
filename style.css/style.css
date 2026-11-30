@@ -1,0 +1,247 @@
+body {
+  background-color: rgb(227, 243, 243);
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+/* top bord */
+.name-bord {
+  text-align: center;
+  padding: 30px;
+  margin: auto;
+  color: rgb(250, 250, 250);
+  background: rgb(41, 85, 167);
+  border-radius: 40px;
+  width: 60%;
+}
+.p {
+  margin-bottom: 30px;
+}
+.nav-table {
+  margin: 0 auto;
+  border-collapse: collapse;
+}
+.nav-table td {
+  padding: 4px;
+}
+.btn-solid {
+  padding: 10px 10px;
+  background-color: rgb(49, 108, 185);
+  color: aliceblue;
+  text-decoration: none;
+  border-radius: 30px;
+}
+
+/* about bord */
+.about-bord {
+  padding: 50px 30px;
+  margin: 24px auto;
+  color: rgb(44, 54, 138);
+  background: whitesmoke;
+  border-radius: 40px;
+  width: 60%;
+}
+.about-bord h1 {
+  margin: 0 0 10px;
+  font-size: 28px;
+}
+.about-bord hr {
+  border: none;
+  height: 2px;
+  margin: 0 0 24px;
+  background: linear-gradient(to right, #316cb9, transparent 70%);
+}
+.about-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.me-img-cell {
+  width: 170px;
+  
+}
+.me-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #316cb9;
+}
+.about-text {
+  padding-left: 20px;
+}
+.about-text p {
+  margin-bottom: 14px;
+}
+.spn {
+  color: #1279ff;
+}
+.git-btn {
+  padding: 10px 20px;
+  margin-top: 8px;
+  border: none;
+  background-color: rgb(49, 108, 185);
+  color: aliceblue;
+  border-radius: 40px;
+  font-family: inherit;
+}
+
+/* skills bord */
+.myskills-bord {
+  padding: 70px 30px;
+  margin: 24px auto;
+  color: rgb(44, 54, 138);
+  background: whitesmoke;
+  border-radius: 40px;
+  width: 60%;
+}
+.skills-table {
+  width: 100%;
+  border-spacing: 12px;
+}
+.skill-box {
+  width: 25%;
+  padding: 15px;
+  background: #ffeeee;
+  border: 1px solid #9fc1ee;
+  border-radius: 29px;
+}
+.skill-box h3 {
+  color: #1e3a8a;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+.skill-box p {
+  color: #3874c9;
+  font-size: 13px;
+  margin: 0;
+}
+.myskills-bord hr {
+  border: none;
+  height: 2px;
+  margin: 0 0 24px;
+  background: linear-gradient(to right, #316cb9, transparent 70%);
+}
+
+/* exp-bord */
+.exp-bord {
+  padding: 30px 30px;
+  margin: 24px auto;
+  color: rgb(44, 54, 138);
+  background: whitesmoke;
+  border-radius: 40px;
+  width: 60%;
+}
+.exp-bord hr {
+  border: none;
+  height: 2px;
+  margin: 0 0 24px;
+  background: linear-gradient(to right, #316cb9, transparent 70%);
+}
+.exp-box {
+  background: #ffffff;
+  border: 1px solid #9fc1ee;
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+.exp-box h3 {
+  font-size: 18px;
+  margin: 0 0 4px;
+}
+.exp-box span {
+  color: #3874c9;
+  font-size: 14px;
+}
+.exp-box h4 {
+  color: #043170;
+  font-size: 14px;
+  margin: 16px 0 10px;
+}
+.exp-box p {
+  font-size: 14px;
+  margin: 0;
+}
+.exp-table {
+  width: 100%;
+}
+.icon-cell {
+  width: 90px;
+}
+.text-cell {
+  padding-left: 18px;
+}
+.exp-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 16px;
+  border: 1px solid #9fc1ee;
+  object-fit: cover;
+}
+
+/* the contact-bord*/
+.contact-bord {
+  padding: 50px 30px;
+  margin: 24px auto;
+  color: rgb(44, 54, 138);
+  background: rgb(34, 54, 109);
+  border-radius: 40px;
+  width: 60%;
+}
+.contact-box h1 {
+  color: #ffffff;
+}
+.contact-box hr {
+  border: none;
+  height: 2px;
+  margin: 0 0 24px;
+  background: linear-gradient(to right, #316cb9, transparent 70%);
+}
+.contact-box p {
+  color: #ffeeee;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.face-btn{
+  padding: 10px 10px;
+  background-color: rgb(49, 108, 185);
+  color: aliceblue;
+  text-decoration: none;
+  border-radius: 30px;
+  margin-right: 10px;
+}
+.wats-btn{
+  padding: 10px 10px;
+  background-color: rgb(49, 108, 185);
+  color: aliceblue;
+  text-decoration: none;
+  border-radius: 30px;
+  margin-right: 10px;
+}
+.github-btn{
+  padding: 10px 10px;
+  background-color: rgb(49, 108, 185);
+  color: aliceblue;
+  text-decoration: none;
+  border-radius: 30px;
+  margin-right: 10px;
+}
+.gmail-btn{
+  padding: 10px 10px;
+  background-color: rgb(49, 108, 185);
+  color: aliceblue;
+  text-decoration: none;
+  border-radius: 30px;
+  margin-right: 10px;
+}
+
+/* the last thing (copyrights) */
+.copyright{
+  padding: 50px 30px;
+  margin: 24px auto;
+  color: rgb(44, 54, 138);
+  background: rgb(34, 54, 109);
+  border-radius: 40px;
+  width: 60%;
+  color: whitesmoke;
+  text-align: center;
+}
